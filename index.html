@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путешествия по России</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./pages/index.css">
+</head>
+<body class="page">
+  <div class="page__container">
+    <header class="header">
+      <img class="header__logo" src="./images/header-logo.svg" alt="Логотип Россия">
+      <ul class="header__lang-links">
+        <li><a class="header__lang-link header__lang-link_active" href="#">Ru</a></li>
+        <li><a class="header__lang-link" href="#">En</a></li>
+      </ul>
+    </header>
+
+    <main class="content">
+      <section class="lead">
+        <h1 class="lead__title">Путешествия по России</h1>
+        <p class="lead__subtitle">Настоящая страна не в выпусках новостей, а здесь.</p>
+        <figure class="lead__figure">
+          <div class="lead__image-wrap">
+            <img class="lead__image" src="./images/lead-polka.jpg" alt="Вид из окна поезда на просторы России">
+            <svg class="lead__route-overlay" viewBox="0 0 984 615" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.7"/>
+                </filter>
+              </defs>
+              <path d="M58 232 C125 224, 165 270, 224 275 C295 282, 345 245, 420 264 C495 282, 550 340, 628 338 C712 335, 765 292, 835 312 C885 326, 912 344, 932 340" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" filter="url(#shadow)"/>
+              <g fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" filter="url(#shadow)">
+                <circle cx="58" cy="232" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="58" y="214" text-anchor="middle">ПСКОВ</text>
+
+                <circle cx="148" cy="252" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="148" y="278" text-anchor="middle">ТВЕРЬ</text>
+
+                <circle cx="246" cy="276" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="246" y="256" text-anchor="middle">ЯРОСЛАВЛЬ</text>
+
+                <circle cx="362" cy="260" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="362" y="286" text-anchor="middle">КИРОВ</text>
+
+                <circle cx="478" cy="285" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="478" y="264" text-anchor="middle">ПЕРМЬ</text>
+
+                <circle cx="592" cy="336" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="592" y="362" text-anchor="middle">ТЮМЕНЬ</text>
+
+                <circle cx="712" cy="322" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="712" y="302" text-anchor="middle">ОМСК</text>
+
+                <circle cx="826" cy="310" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="826" y="336" text-anchor="middle">КРАСНОЯРСК</text>
+
+                <circle cx="932" cy="340" r="5" fill="#2A2C2F" stroke="#FFFFFF" stroke-width="2.5"/>
+                <text x="915" y="320" text-anchor="end">УЛАН-УДЭ</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption class="lead__caption">ваша полка — верхняя</figcaption>
+        </figure>
+      </section>
+
+      <section class="intro">
+        <div class="intro__container">
+          <h2 class="intro__title">Чего мы там не видели?</h2>
+          <p class="intro__text">По опросам ВЦИОМ, 95% россиян мечтают куда-нибудь поехать, но только 36% планируют провести отпуск в родной стране. Мол, чего мы тут, дома, не видели? На самом деле, Россия — это целая вселенная с ласковым морем юга, густыми лесами Саян и суровыми льдами плато Путорана. А ещё увидеть все эти красоты можно без миллионов на счету, загранпаспорта и многочасовых перелётов. Как, например, Вера Башмакова — смелая молодая мама, которая взяла в охапку троих детей, усадила их в свою «Ладу» и проехала 20 тысяч километров по родной стране. Мы выбрали и описали некоторые интересные места, достойные вашего отпуска.</p>
+          <ul class="intro__list">
+            <li class="intro__list-item"><span class="intro__span-accent">Часовых поясов</span> 11</li>
+            <li class="intro__list-item"><span class="intro__span-accent">Объектов природного наследия ЮНЕСКО</span> 12</li>
+            <li class="intro__list-item"><span class="intro__span-accent">Объектов культурного наследия ЮНЕСКО</span> 16</li>
+            <li class="intro__list-item"><span class="intro__span-accent">Природных заповедников</span> 105</li>
+            <li class="intro__list-item"><span class="intro__span-accent">Аэропортов</span> 241</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="photo-grid" aria-label="Фотогалерея природы России">
+        <img class="photo-grid__item" src="./images/photo-grid-01.jpg" alt="Вид из окна поезда на летний берег">
+        <img class="photo-grid__item" src="./images/photo-grid-02.jpg" alt="Заснеженные вершины Кавказа в облаках">
+        <img class="photo-grid__item" src="./images/photo-grid-03.jpg" alt="Утренний туман над полем и стогами сена">
+        <img class="photo-grid__item" src="./images/photo-grid-04.jpg" alt="Хвойный лес в горном тумане">
+        <img class="photo-grid__item" src="./images/photo-grid-05.jpg" alt="Прозрачный лёд озера Байкал">
+        <img class="photo-grid__item" src="./images/photo-grid-06.jpg" alt="Песчаный берег и горы на горизонте">
+        <img class="photo-grid__item" src="./images/photo-grid-07.jpg" alt="Заснеженный пик Эльбруса">
+        <img class="photo-grid__item" src="./images/photo-grid-08.jpg" alt="Волнорезы на побережье северного моря">
+        <img class="photo-grid__item" src="./images/photo-grid-09.jpg" alt="Вулканические холмы Камчатки в дымке">
+        <img class="photo-grid__item" src="./images/photo-grid-10.jpg" alt="Вулкан Камчатки на закате">
+        <img class="photo-grid__item" src="./images/photo-grid-11.jpg" alt="Скалистый берег озера Байкал">
+        <img class="photo-grid__item" src="./images/photo-grid-12.jpg" alt="Горный хребет Ергаки в облаках">
+      </section>
+
+      <section class="places" aria-label="Интересные места России">
+        <article class="place">
+          <h2 class="place__title">Куршская коса</h2>
+          <div class="place__website">
+            <p class="place__url-heading">url</p>
+            <a class="place__link" href="http://park-kosa.ru" target="_blank" rel="noopener noreferrer">park-kosa.ru</a>
+          </div>
+          <img class="place__image" src="./images/place-kosa.jpg" alt="Побережье Куршской косы">
+          <div class="place__paragraphs">
+            <p class="place__paragraph">Здесь, посреди лесов и песчаных дюн, вы сможете увидеть два водных горизонта — спокойного Куршского залива с одной стороны и подёрнутого рябью волн Балтийского моря с другой. Уникальная природная зона на краю российского анклава.</p>
+            <p class="place__paragraph">На этом Калининградская область не заканчивается. Для путешественника и исследователя там же по соседству — самая западная точка России, Балтийская коса, — и немецкое наследие россыпи небольших приморских городов. Атмосфера здешних мест исключает суету, окуная в спокойствие природы и запах стального, прохладного моря.</p>
+          </div>
+        </article>
+
+        <article class="place">
+          <h2 class="place__title">Кольский</h2>
+          <div class="place__website">
+            <p class="place__url-heading">url</p>
+            <a class="place__link" href="https://yourshot.nationalgeographic.com/photos/?keywords=kolskiy" target="_blank" rel="noopener noreferrer">National Geographic</a>
+          </div>
+          <img class="place__image" src="./images/place-kolsky.jpg" alt="Заснеженные скалы Кольского полуострова">
+          <div class="place__paragraphs">
+            <p class="place__paragraph">Почти весь полуостров находится за Полярным кругом. Саамская тундра, от которой на юг — тайга, а на север — Ледовитый океан, прикидывающийся Баренцевым морем.</p>
+            <p class="place__paragraph">Возможно, вы смотрели Звягинцева и даже слышали историю арктического фестиваля в Териберке. Возможно, слово «Хибины» не осталось под снегом школьных воспоминаний об уроках географии. Возможно, вы не интересовались пронизывающей земную кору сверхглубокой скважиной, а от апатитов вас давно накрывает апатия. Но ваша мечта увидеть северное сияние начинает сбываться с билетом в Мурманск.</p>
+          </div>
+        </article>
+
+        <article class="place">
+          <h2 class="place__title">Алтай</h2>
+          <div class="place__website">
+            <p class="place__url-heading">url</p>
+            <a class="place__link" href="https://www.youtube.com/watch?v=7ZEsoV7kWAQ" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+          <img class="place__image" src="./images/place-altai.jpg" alt="Зелёный лес и горы Алтая">
+          <div class="place__paragraphs">
+            <p class="place__paragraph">Алтай — одно из красивейших мест в России. В первую очередь из-за гор: если ехать вдоль хребта, вы увидите склоны, усыпанные соснами, горные реки и озёра. А если вы откроете в автомобиле окна, сможете познакомиться с невидимым чудом здешних мест — горным воздухом.</p>
+            <p class="place__paragraph">Климат на Алтае умеренный, поэтому ехать сюда лучше всего летом. Так вы увидите всё разнообразие местной флоры и фауны. По лесам Алтая бродят лоси, над хребтами летают орлы, а на равнинах пасутся косули. И знаменитые манулы — тоже обитатели Алтайского края.</p>
+          </div>
+        </article>
+
+        <article class="place">
+          <h2 class="place__title">Зимний Байкал</h2>
+          <div class="place__website">
+            <p class="place__url-heading">url</p>
+            <a class="place__link" href="https://vk.com/baikalmile" target="_blank" rel="noopener noreferrer">https://vk.com/baikalmile</a>
+          </div>
+          <img class="place__image" src="./images/place-baikal.jpg" alt="Прозрачный лёд зимнего Байкала">
+          <div class="place__paragraphs">
+            <p class="place__paragraph">Всем известен Байкал как крупнейшее озеро в мире. Многие также знают, что это самый большой источник пресной воды и одно из красивейших мест в России.</p>
+            <p class="place__paragraph">Конечно, это всё так. Но Байкал ещё идеальное место для соревнований по скийорингу. Это такой вид спорта, когда лыжник привязывает себя к мотоциклу, и тандем старается развить как можно большую скорость на льду. В марте 2019 года на фестивале «Байкальская миля» был поставлен мировой рекорд — 197.011 км/ч.</p>
+          </div>
+        </article>
+
+        <article class="place">
+          <h2 class="place__title">Карелия</h2>
+          <div class="place__website">
+            <p class="place__url-heading">url</p>
+            <a class="place__link" href="http://vodlozero.ru" target="_blank" rel="noopener noreferrer">http://vodlozero.ru/</a>
+          </div>
+          <img class="place__image" src="./images/place-karelia.jpg" alt="Озеро и хвойный лес Карелии">
+          <div class="place__paragraphs">
+            <p class="place__paragraph">Сибирь заканчивается не на Урале, а в Карелии: образующая тайгу сибирская лиственница не растёт западнее Водлозера. Зато здесь она вымахивает на 30 метров — леса карельских национальных парков из-за непроходимых болот никогда не знали топора. Некоторым соснам уже больше чем полтысячелетия. Прикоснитесь к живому существу, видевшему солнце раньше, чем увидал его Иван Грозный. В девственном лесу на сотню километров не встретишь тропы. А на редких тропинках деревья в паре метров от земли помечены медвежьими когтями. Чтобы все знали, кто тут хозяин.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="cover">
+        <a class="cover__link" href="https://stampsy.com/na-elektrichkakh-do-baikala" target="_blank" rel="noopener noreferrer">
+          <h2 class="cover__title">До Байкала «на собаках»</h2>
+          <p class="cover__subtitle">По мотивам учебной темы о Транссибе — путешествие от столицы до Байкала на электричках.</p>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav class="footer__nav" aria-label="Полезные сервисы">
+        <ul class="footer__links">
+          <li><a class="footer__link" href="https://yandex.ru/maps" target="_blank" rel="noopener noreferrer">Карты</a></li>
+          <li><a class="footer__link" href="https://yandex.ru/pogoda" target="_blank" rel="noopener noreferrer">Погода</a></li>
+          <li><a class="footer__link" href="https://rasp.yandex.ru" target="_blank" rel="noopener noreferrer">Расписание</a></li>
+          <li><a class="footer__link" href="https://calendar.yandex.ru" target="_blank" rel="noopener noreferrer">Календарь</a></li>
+          <li><a class="footer__link" href="https://travel.yandex.ru" target="_blank" rel="noopener noreferrer">Путешествия</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copyright">© 2026. Путешествия по России</p>
+    </footer>
+  </div>
+</body>
+</html>

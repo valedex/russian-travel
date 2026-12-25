@@ -1,0 +1,15 @@
+.page {
+  min-width: 280px;
+  overflow-x: hidden;
+  background-color: #2a2c2f;
+  color: #ffffff;
+  font-family: 'Inter', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.page__container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
